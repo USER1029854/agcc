@@ -1,0 +1,33 @@
+## Storage layout confirmation
+  slot 5 _owner(Ownable): 586056220288899318791189063275666431098513705015  (0x66a7ab7888df59d64f26f3c75c86d6f66cfac837) owner=0x66a7ab7888df59d64f26f3c75c86d6f66cfac837
+  slot 26 poolBurnCooldown: 6900  (0x1af4) MATCH
+  slot 27 lastPoolBurnTime: 1786888801  (0x6a81c261) MATCH
+
+## CREATE2 pair integrity: does the canonical factory recognize POOL?
+  factory.getPair(AGCC,USDT) = 0xa877733c5496f6a5a423fd855e635463c59ae210  ==POOL? True
+  factory.INIT_CODE_PAIR_HASH = 0x57224589c67f3f30a6b0d7a1b54cf3153ab84563bc609ef41dfb34f8b2974d2d
+  computed CREATE2 pair = 0xa877733c5496f6a5a423fd855e635463c59ae210  ==POOL? True
+
+## Simulate state-changing fns from arbitrary unprivileged EOA (0x1111111111111111111111111111111111111111)
+  burnFromLiquidityPool()            -> ok=False PoolBurnCooldownActive(uint256) args=[1786895701]
+  openTrading()                      -> ok=False NotTradeOpener(address) args=[97433442488726861213578988847752201310395502865]
+  setWhitelist(RANDO,true)           -> ok=False OwnableUnauthorizedAccount(address) args=[97433442488726861213578988847752201310395502865]
+  setRepurchaseWallet(RANDO)         -> ok=False OwnableUnauthorizedAccount(address) args=[97433442488726861213578988847752201310395502865]
+  setPoolBurnCooldown(0)             -> ok=False OwnableUnauthorizedAccount(address) args=[97433442488726861213578988847752201310395502865]
+
+## Same burnFromLiquidityPool() from the whitelisted BOT (to show whitelist gives no burn advantage)
+  from BOT -> ok=False PoolBurnCooldownActive(uint256) args=[1786895701]
+
+## Prove post-cooldown burn SUCCEEDS from arbitrary EOA via state override (zero lastPoolBurnTime slot 27)
+  with lastPoolBurnTime:=0 override -> ok=True res=0x
+
+## Deployer's 5 other deployments — identify
+  0x67033eb5c319fec8fd85d362ffe84df4d98ca1cf  name='' verified=False
+  0x2407a59a1761faa5f46d2115a86e36395db3e59f  name='' verified=False
+  0x8d1961dd0ff9548f55169d256ab33f4f50e0f847  name='' verified=False
+  0x6641aaf6d86fb24eb168f195937e297a67c502e6  name='' verified=False
+  0xde8648249df02e87a75e1ba8e1c366f1e0d51e16  name='' verified=False
+
+## Classify large holders
+  holder_20M 0xa35857c9eac90fd5f17bec8ff4bb3c9673a0d3aa contract=False code=0x
+  holder_544 0x60ea27f964b48a771e67e976b053d40fda6b8e46 contract=False code=0x

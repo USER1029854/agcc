@@ -1,0 +1,32 @@
+{
+  "block": 495176416,
+  "timestamp": 1786892667,
+  "reserves": {
+    "AGCC": 500786453324546895195373,
+    "USDT": 19005262069,
+    "blockTimestampLast": 1786892479
+  },
+  "usdt_side_usd": 19005.262069,
+  "agcc_price_scaled1e18": 37950,
+  "opening_price_scaled1e18": 30174,
+  "sell_twap_scaled1e18": 37950,
+  "priceDropBps": 0,
+  "currentSellTaxBps": 300,
+  "buyPaused": 1,
+  "lastPoolBurnTime": 1786888801,
+  "poolBurnCooldown": 6900,
+  "nextBurnAllowed": 1786895701,
+  "balances": {
+    "owner_AGCC": 970000000000000000000000000,
+    "pool_AGCC": 500786453324546895195373,
+    "pool_USDT": 19005262069,
+    "wl1_AGCC": 9462163138390651394202749,
+    "bot_AGCC": 38983163644079790081,
+    "distributor_USDT": 0,
+    "dead_AGCC": 36467425121157630811797
+  },
+  "lp_totalSupply": 100000000000000000,
+  "lp_held_by_wl1": 99999999999999000,
+  "totalSupply": 1000000000000000000000000000,
+  "circulatingSupply": 999963532574878842369188203
+}
