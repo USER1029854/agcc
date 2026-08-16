@@ -1,0 +1,15 @@
+{
+  "token0": "0xdb2691883a495da8cec672ed3e3ff33687777777",
+  "token1": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+  "pool_factory": "0x02a84c1b3bbd7401a5f7fa98a384ebc70bb5749e",
+  "lp_totalSupply": 100000000000000000,
+  "reserves": [
+    500786600883019348946655,
+    19005256455,
+    1786890876
+  ],
+  "router_factory": "0x02a84c1b3bbd7401a5f7fa98a384ebc70bb5749e",
+  "router_WETH": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+  "agcc_in_pool": 500786600883019348946655,
+  "usdt_in_pool": 19005256455
+}

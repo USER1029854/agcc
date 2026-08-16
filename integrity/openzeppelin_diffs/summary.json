@@ -1,0 +1,116 @@
+[
+  {
+    "file": "contracts/utils/Comparators.sol",
+    "version": "5.1.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/Context.sol",
+    "version": "5.0.1",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/introspection/IERC165.sol",
+    "version": "5.4.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/token/ERC20/IERC20.sol",
+    "version": "5.4.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/Panic.sol",
+    "version": "5.1.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/math/SafeCast.sol",
+    "version": "5.6.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/SlotDerivation.sol",
+    "version": "5.5.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/StorageSlot.sol",
+    "version": "5.1.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/interfaces/draft-IERC6093.sol",
+    "version": "5.5.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/interfaces/IERC165.sol",
+    "version": "5.4.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/interfaces/IERC20.sol",
+    "version": "5.4.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "version": "5.4.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/access/Ownable.sol",
+    "version": "5.0.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/math/Math.sol",
+    "version": "5.6.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/token/ERC20/ERC20.sol",
+    "version": "5.5.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/interfaces/IERC1363.sol",
+    "version": "5.4.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/token/ERC20/utils/SafeERC20.sol",
+    "version": "5.5.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/Arrays.sol",
+    "version": "5.6.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  },
+  {
+    "file": "contracts/utils/structs/EnumerableSet.sol",
+    "version": "5.6.0",
+    "status": "IDENTICAL",
+    "extra": ""
+  }
+]
